@@ -1,0 +1,27 @@
+<DOCTYPE html>
+<html>
+<head>
+	<title>Multiply Two Numbers</title>
+</head>
+<body>
+	<h2>Multiply Two Numbers</h2>
+	<input type="number" id="Pnum1" placeholder="Enter first number">
+	<input type="number" id="Pnum2" placeholder="Enter second number">
+	<button onclick="calculateProduct()">Calculate product</button>
+	<p>Result: <span id="Presult"></span></p>
+	
+	<script>
+		function calculateProduct () {
+			// Get the values from the input fields 
+			let num1 = parseFloat(document.getElementById('Pnum1').value);
+			let num2 = parseFloat(document.getElementById('Pnum2').value);
+			
+			// Calculate the product
+			let product= Pnum1 * Pnum2; 
+			
+			// Display the result 
+			document.getElementById('result').textContent = product;
+		}
+	</script>
+<body>
+</html>
